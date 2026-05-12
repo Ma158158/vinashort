@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>VinaShort</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s){
+if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '981936764536552');
+fbq('track', 'PageView');
+
+document.addEventListener("DOMContentLoaded", function () {
+    const cta = document.querySelector(".cta-link");
+    if(cta){
+        cta.addEventListener("click", function(){
+            fbq('track', 'ViewContent');
+            fbq('trackCustom', 'CTA_Click');
+        });
+    }
+});
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=981936764536552&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    min-height:100vh;
+    background:
+        radial-gradient(circle at top right, rgba(255,216,77,.45), transparent 28%),
+        radial-gradient(circle at top left, rgba(122,92,255,.28), transparent 32%),
+        linear-gradient(180deg,#fff8e8 0%,#f5f1ff 42%,#ffffff 100%);
+    font-family:Arial,Helvetica,sans-serif;
+    color:#1a1a1a;
+    overflow-x:hidden;
+}
+
+.container{
+    width:100%;
+    max-width:480px;
+    margin:0 auto;
+    padding-bottom:150px;
+}
+
+.logo-box{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:16px 18px 10px;
+}
+
+.logo-box img{
+    width:38px;
+    height:38px;
+    border-radius:10px;
+    object-fit:cover;
+}
+
+.logo-text{
+    font-size:21px;
+    font-weight:900;
+}
+
+.badge{
+    margin:12px auto 0;
+    width:max-content;
+    max-width:90%;
+    padding:8px 14px;
+    border-radius:999px;
+    background:rgba(255,255,255,.72);
+    color:#7a5cff;
+    font-size:13px;
+    font-weight:700;
+    box-shadow:0 6px 18px rgba(122,92,255,.12);
+}
+
+.hero{
+    padding:22px 20px 18px;
+    text-align:center;
+}
+
+.hero-title{
+    font-size:34px;
+    font-weight:950;
+    line-height:1.22;
+    margin-bottom:14px;
+}
+
+.highlight{
+    color:#ff9800;
+}
+
+.hero-desc{
+    font-size:16px;
+    color:#555;
+    line-height:1.65;
+}
+
+.reward-card{
+    margin:20px;
+    padding:20px;
+    border-radius:26px;
+    background:linear-gradient(135deg,#7a5cff,#b84dff);
+    color:#fff;
+    box-shadow:0 16px 38px rgba(122,92,255,.28);
+    position:relative;
+    overflow:hidden;
+}
+
+.reward-card:after{
+    content:"";
+    position:absolute;
+    width:150px;
+    height:150px;
+    right:-55px;
+    top:-55px;
+    background:rgba(255,255,255,.16);
+    border-radius:50%;
+}
+
+.reward-title{
+    font-size:22px;
+    font-weight:900;
+    margin-bottom:8px;
+}
+
+.reward-text{
+    font-size:14px;
+    line-height:1.7;
+    opacity:.95;
+}
+
+.stats{
+    display:flex;
+    gap:10px;
+    padding:0 20px;
+    margin:22px 0 26px;
+}
+
+.stat-item{
+    flex:1;
+    background:rgba(255,255,255,.78);
+    border-radius:18px;
+    padding:15px 8px;
+    text-align:center;
+    box-shadow:0 8px 22px rgba(122,92,255,.1);
+}
+
+.stat-number{
+    font-size:20px;
+    font-weight:900;
+    color:#ff9800;
+    margin-bottom:6px;
+}
+
+.stat-text{
+    font-size:12px;
+    color:#666;
+}
+
+.section{
+    padding:0 20px;
+    margin-bottom:24px;
+}
+
+.section-title{
+    font-size:22px;
+    font-weight:900;
+    margin-bottom:16px;
+}
+
+.step{
+    display:flex;
+    align-items:flex-start;
+    background:rgba(255,255,255,.72);
+    border-radius:20px;
+    padding:16px;
+    margin-bottom:12px;
+    box-shadow:0 8px 22px rgba(122,92,255,.08);
+}
+
+.step-icon{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#ffb300,#ff7a00);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-right:12px;
+    flex-shrink:0;
+    font-size:20px;
+}
+
+.step-content h3{
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.step-content p{
+    font-size:13px;
+    color:#555;
+    line-height:1.5;
+}
+
+.comment-box{
+    background:rgba(255,255,255,.72);
+    border-radius:22px;
+    padding:18px;
+    box-shadow:0 8px 22px rgba(122,92,255,.08);
+}
+
+.comment{
+    margin-bottom:14px;
+}
+
+.comment:last-child{
+    margin-bottom:0;
+}
+
+.comment-name{
+    font-size:13px;
+    color:#ff9800;
+    font-weight:700;
+    margin-bottom:4px;
+}
+
+.comment-text{
+    font-size:14px;
+    color:#555;
+    line-height:1.5;
+}
+
+.bottom-bar{
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    z-index:99;
+    padding:14px 16px calc(18px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    box-shadow:0 -8px 24px rgba(0,0,0,.06);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.cta-link{
+    width:100%;
+    max-width:420px;
+    display:block;
+    text-decoration:none;
+}
+
+.cta-btn{
+    width:100%;
+    height:58px;
+    border:none;
+    border-radius:999px;
+    background:linear-gradient(90deg,#7a5cff,#b84dff);
+    color:#fff;
+    font-size:20px;
+    font-weight:900;
+    box-shadow:0 12px 30px rgba(184,77,255,.35);
+    animation:pulse 1.6s infinite;
+    cursor:pointer;
+}
+
+@keyframes pulse{
+    0%,100%{transform:scale(1);}
+    50%{transform:scale(1.025);}
+}
+
+.bottom-tip{
+    margin-top:8px;
+    font-size:12px;
+    color:#777;
+    text-align:center;
+}
+
+@media(max-width:360px){
+    .hero-title{font-size:30px;}
+    .reward-title{font-size:20px;}
+    .cta-btn{height:56px;font-size:18px;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="logo-box">
+        <img src="./logo.png" alt="VinaShort logo">
+        <div class="logo-text">VinaShort</div>
+    </div>
+
+    <div class="badge">🎬 Phim ngắn hot · Nhiệm vụ mỗi ngày · Nhận xu</div>
+
+    <div class="hero">
+        <div class="hero-title">
+            Xem phim ngắn<br>
+            <span class="highlight">nhận xu mỗi ngày</span>
+        </div>
+        <div class="hero-desc">
+            Thưởng thức nhiều bộ phim ngắn hấp dẫn,<br>
+            điểm danh và làm nhiệm vụ để nhận xu.
+        </div>
+    </div>
+
+    <div class="reward-card">
+        <div class="reward-title">Xu có thể đổi thưởng</div>
+        <div class="reward-text">
+            Hoàn thành nhiệm vụ trong ứng dụng để tích lũy xu và đổi nhiều phần thưởng hấp dẫn.
+        </div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-item">
+            <div class="stat-number">128K+</div>
+            <div class="stat-text">Đang xem</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">Mỗi ngày</div>
+            <div class="stat-text">Nhận xu</div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-number">98%</div>
+            <div class="stat-text">Hài lòng</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Cách nhận xu</div>
+
+        <div class="step">
+            <div class="step-icon">🎬</div>
+            <div class="step-content">
+                <h3>Xem phim ngắn hấp dẫn</h3>
+                <p>Nhiều nội dung mới được cập nhật thường xuyên.</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-icon">📅</div>
+            <div class="step-content">
+                <h3>Điểm danh mỗi ngày</h3>
+                <p>Đăng nhập hằng ngày để nhận thêm phần thưởng.</p>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-icon">⭐</div>
+            <div class="step-content">
+                <h3>Làm nhiệm vụ đơn giản</h3>
+                <p>Hoàn thành nhiệm vụ trong ứng dụng để nhận xu.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Người dùng nói gì?</div>
+        <div class="comment-box">
+            <div class="comment">
+                <div class="comment-name">Người dùng***</div>
+                <div class="comment-text">Phim ngắn rất cuốn, mỗi ngày đều có nội dung mới.</div>
+            </div>
+            <div class="comment">
+                <div class="comment-name">Người dùng***</div>
+                <div class="comment-text">Vừa xem phim vừa làm nhiệm vụ nhận xu, khá thú vị.</div>
+            </div>
+            <div class="comment">
+                <div class="comment-name">Người dùng***</div>
+                <div class="comment-text">Giao diện dễ dùng, thao tác rất đơn giản.</div>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<div class="bottom-bar">
+    <a class="cta-link" href="https://vinashort.vn/video?sid=3&eq=1&link_id=1004213">
+        <button class="cta-btn">Tiếp tục xem</button>
+    </a>
+    <div class="bottom-tip">Một số nội dung cần mở khóa để xem</div>
+</div>
+
+</body>
+</html>
